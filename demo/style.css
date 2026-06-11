@@ -1,0 +1,31 @@
+body {
+    font-family: Arial;
+    background: #eeeeee;
+}
+
+.box {
+    width: 800px;
+    margin: 30px auto;
+    padding: 20px;
+    background: white;
+}
+
+input,
+select,
+textarea,
+button {
+    width: 100%;
+    padding: 8px;
+    margin: 5px 0;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+td,
+th {
+    border: 1px solid black;
+    padding: 8px;
+}
